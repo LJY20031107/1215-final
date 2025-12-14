@@ -1,0 +1,1317 @@
+{
+  "items": [
+    {
+      "id": "Q01",
+      "title": "01",
+      "context": [
+        {
+          "role": "client",
+          "text": "Lately it feels like we’re not really in a relationship anymore. We barely talk, and when we do, it’s just about random small things."
+        },
+        {
+          "role": "counselor",
+          "text": "It sounds like the two of you are technically still together, but the connection you used to feel just isn’t really there now."
+        },
+        {
+          "role": "client",
+          "text": "Yeah. We haven’t had a big fight or anything, but his replies get shorter, and sometimes he just doesn’t answer at all. I end up staring at my phone, wondering if I should say something or just leave it."
+        },
+        {
+          "role": "counselor",
+          "text": "So you’re stuck in this in-between place—nothing clearly ended, but you don’t really feel chosen or paid attention to either."
+        },
+        {
+          "role": "client",
+          "text": "Exactly. And because there’s no clear reason, I keep telling myself I’m overthinking it, that maybe he’s just busy. But deep down I know it hasn’t felt right for a long time."
+        },
+        {
+          "role": "counselor",
+          "text": "You’re trying to be “understanding” on the surface, while another part of you has been feeling off for quite a while and doesn’t know how long you can keep pretending it’s fine."
+        },
+        {
+          "role": "client",
+          "text": "I don’t even know if I’m sad, angry, or just numb at this point. I just feel tired of being the only one who seems to notice that something is wrong."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q02",
+      "title": "02",
+      "context": [
+        {
+          "role": "client",
+          "text": "Things were tense for weeks, but yesterday we finally talked—like really talked. It felt different from the usual small-talk we’ve been having."
+        },
+        {
+          "role": "counselor",
+          "text": "That must have felt meaningful, especially after feeling distant for so long."
+        },
+        {
+          "role": "client",
+          "text": "Yeah… it wasn’t perfect, but at least he seemed willing to listen instead of shutting down or brushing things off."
+        },
+        {
+          "role": "counselor",
+          "text": "Even if everything isn’t resolved, being listened to can make the whole situation feel less lonely."
+        },
+        {
+          "role": "client",
+          "text": "I still don’t know what this means for us long-term… but for the first time in a while, it didn’t feel hopeless."
+        },
+        {
+          "role": "counselor",
+          "text": "It sounds like there’s still uncertainty, but now there’s also space for possibility—not just silence."
+        },
+        {
+          "role": "client",
+          "text": "I’m almost scared to feel relieved. Like, what if this was just a one-time moment and everything goes back to the way it was?"
+        },
+        {
+          "role": "counselor",
+          "text": "Part of you wants to trust this shift, and another part is protecting itself from getting hurt again."
+        },
+        {
+          "role": "client",
+          "text": "Yeah… I just hope this wasn’t just my imagination."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q03",
+      "title": "03",
+      "context": [
+        {
+          "role": "client",
+          "text": "We argued again last night. I thought we were finally making progress, but everything blew up."
+        },
+        {
+          "role": "counselor",
+          "text": "That sounds exhausting—feeling like things might improve, only for everything to collapse again."
+        },
+        {
+          "role": "client",
+          "text": "He kept twisting my words, acting like I was attacking him when I was just trying to explain how I felt."
+        },
+        {
+          "role": "counselor",
+          "text": "Being misunderstood like that can feel incredibly unfair and painful."
+        },
+        {
+          "role": "client",
+          "text": "At one point I just shut down because nothing I said mattered. He just talked over me."
+        },
+        {
+          "role": "counselor",
+          "text": "When you stop being heard, it makes sense that speaking stops feeling worth it."
+        },
+        {
+          "role": "client",
+          "text": "And afterward he acted normal, like nothing happened. No apology. No effort. Nothing."
+        },
+        {
+          "role": "counselor",
+          "text": "That must have hurt—to still carry the emotional weight while he moves on as if nothing happened."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know how many more times I can go through this."
+        }
+      ]
+    }
+    ,    
+    {
+      "id": "Q04",
+      "title": "04",
+      "context": [
+        {
+          "role": "client",
+          "text": "Some days I feel like we’re finally connecting again, like we’re still good together."
+        },
+        {
+          "role": "counselor",
+          "text": "And on those days, things feel lighter—like the relationship is still worth holding onto."
+        },
+        {
+          "role": "client",
+          "text": "But other days it feels like I’m invisible, like nothing I say matters to him."
+        },
+        {
+          "role": "counselor",
+          "text": "The contrast between those moments sounds really hard to sit with."
+        },
+        {
+          "role": "client",
+          "text": "I keep asking myself if I’m expecting too much… or if he just stopped caring."
+        },
+        {
+          "role": "counselor",
+          "text": "It makes sense that you’d question yourself when the signals feel so mixed."
+        },
+        {
+          "role": "client",
+          "text": "And then out of nowhere he’ll do something incredibly thoughtful, and I think, “See? He cares.”"
+        },
+        {
+          "role": "counselor",
+          "text": "Those moments make everything confusing—because they don’t match the distance you feel other times."
+        },
+        {
+          "role": "client",
+          "text": "I feel like I’m constantly trying to guess which version of him I’m going to get."
+        },
+        {
+          "role": "counselor",
+          "text": "Living in that uncertainty sounds emotionally exhausting."
+        },
+        {
+          "role": "client",
+          "text": "Yeah… and I don’t know if I can keep doing this, but I also don’t know how to stop."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q05",
+      "title": "05",
+      "context": [
+        {
+          "role": "client",
+          "text": "I’ve been studying almost every day, but everything feels slow. Nothing clicks the way I expected it to."
+        },
+        {
+          "role": "counselor",
+          "text": "It sounds like you’ve been pushing yourself for a long time, even though the progress feels frustratingly slow."
+        },
+        {
+          "role": "client",
+          "text": "Yeah. I keep hoping it’ll suddenly make sense, but it never really does."
+        },
+        {
+          "role": "counselor",
+          "text": "That waiting-for-breakthrough feeling can be heavy—especially when you’re still putting in the effort."
+        },
+        {
+          "role": "client",
+          "text": "I’m not falling apart or anything… I’m just tired."
+        },
+        {
+          "role": "counselor",
+          "text": "Sometimes the hardest part isn’t a crisis—it’s the long stretch of doing your best without seeing the payoff."
+        },
+        {
+          "role": "client",
+          "text": "I guess I’m just hoping the work will mean something eventually."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q06",
+      "title": "06",
+      "context": [
+        {
+          "role": "client",
+          "text": "I managed to finish one assignment today. It took longer than I wanted, but I actually did it."
+        },
+        {
+          "role": "counselor",
+          "text": "After struggling for so long, finishing something must have felt meaningful."
+        },
+        {
+          "role": "client",
+          "text": "Yeah… it wasn’t perfect, but I didn’t freeze like before. I could actually think."
+        },
+        {
+          "role": "counselor",
+          "text": "That shift—being able to move instead of feeling stuck—can bring a different kind of relief."
+        },
+        {
+          "role": "client",
+          "text": "I’m scared it was just luck or a random good day."
+        },
+        {
+          "role": "counselor",
+          "text": "Part of you wants to trust this progress, and another part isn’t sure if it’s safe to believe in it yet."
+        },
+        {
+          "role": "client",
+          "text": "Exactly. I don’t want to get my hopes up and then fall back again."
+        },
+        {
+          "role": "counselor",
+          "text": "It makes sense that you’d protect yourself from disappointment."
+        },
+        {
+          "role": "client",
+          "text": "I just hope this wasn’t a fluke."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q07",
+      "title": "07",
+      "context": [
+        {
+          "role": "client",
+          "text": "I thought I could handle everything, but now everything feels heavier."
+        },
+        {
+          "role": "counselor",
+          "text": "When expectations keep rising and nothing feels easier, it can become overwhelming fast."
+        },
+        {
+          "role": "client",
+          "text": "I try to study, but my brain just shuts down. It’s like everything is blurry and I can’t focus."
+        },
+        {
+          "role": "counselor",
+          "text": "That kind of mental shutdown can feel scary—like you’re trying but your mind won’t cooperate."
+        },
+        {
+          "role": "client",
+          "text": "And then I panic because time is running out, which makes everything worse."
+        },
+        {
+          "role": "counselor",
+          "text": "It’s hard when pressure turns into fear instead of motivation."
+        },
+        {
+          "role": "client",
+          "text": "I’m tired of feeling behind. Everyone else seems fine and I’m just falling apart quietly."
+        },
+        {
+          "role": "counselor",
+          "text": "Feeling alone in that struggle can make the weight even heavier."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know how much longer I can keep pretending I’m okay."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q08",
+      "title": "08",
+      "context": [
+        {
+          "role": "client",
+          "text": "Some days I wake up feeling motivated and things make sense."
+        },
+        {
+          "role": "counselor",
+          "text": "And on those days, it feels like maybe things are finally shifting in a good direction."
+        },
+        {
+          "role": "client",
+          "text": "But then the next day everything hits me again and I can’t do anything."
+        },
+        {
+          "role": "counselor",
+          "text": "That swing sounds exhausting—going from momentum to paralysis."
+        },
+        {
+          "role": "client",
+          "text": "I keep wondering if I’m actually improving or just cycling."
+        },
+        {
+          "role": "counselor",
+          "text": "It’s confusing when progress and setback feel so close together."
+        },
+        {
+          "role": "client",
+          "text": "And when I finally get something done, I can’t even enjoy it because I’m already worried I won’t be able to repeat it."
+        },
+        {
+          "role": "counselor",
+          "text": "It sounds like the fear of losing progress is almost stronger than the progress itself."
+        },
+        {
+          "role": "client",
+          "text": "Yeah… it feels unstable. Like nothing I do means anything solid."
+        },
+        {
+          "role": "counselor",
+          "text": "There’s movement, but it doesn’t feel reliable yet."
+        },
+        {
+          "role": "client",
+          "text": "I hate not knowing which version of me will show up tomorrow."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q09",
+      "title": "09",
+      "context": [
+        {
+          "role": "client",
+          "text": "I don’t know what’s happening with my friend lately. We talk, but it feels distant."
+        },
+        {
+          "role": "counselor",
+          "text": "Like the words are there, but the connection underneath them isn’t."
+        },
+        {
+          "role": "client",
+          "text": "Yeah. It’s not a fight, not a problem—just… off."
+        },
+        {
+          "role": "counselor",
+          "text": "That subtle disconnect can feel just as heavy as an argument, even without a clear event."
+        },
+        {
+          "role": "client",
+          "text": "I don’t feel angry. Just tired of wondering."
+        },
+        {
+          "role": "counselor",
+          "text": "Sometimes the uncertainty itself is the draining part."
+        },
+        {
+          "role": "client",
+          "text": "I miss how easy things used to be."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q10",
+      "title": "10",
+      "context": [
+        {
+          "role": "client",
+          "text": "We finally talked about what happened between us. Not everything, but at least the big part."
+        },
+        {
+          "role": "counselor",
+          "text": "After holding onto that tension for so long, having that conversation must have felt like a relief."
+        },
+        {
+          "role": "client",
+          "text": "It wasn’t emotional or dramatic, just honest."
+        },
+        {
+          "role": "counselor",
+          "text": "Sometimes honesty without intensity is its own kind of healing."
+        },
+        {
+          "role": "client",
+          "text": "I still feel nervous, though. Like things could fall apart again if we’re not careful."
+        },
+        {
+          "role": "counselor",
+          "text": "It makes sense to feel cautious after being hurt or misunderstood."
+        },
+        {
+          "role": "client",
+          "text": "But at least it doesn’t feel impossible now."
+        },
+        {
+          "role": "counselor",
+          "text": "Hope can be quiet, but still real."
+        },
+        {
+          "role": "client",
+          "text": "I really want us to be okay."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q11",
+      "title": "11",
+      "context": [
+        {
+          "role": "client",
+          "text": "I tried explaining my side again, and they just brushed it off like I was being dramatic."
+        },
+        {
+          "role": "counselor",
+          "text": "Being dismissed like that when you’re trying to be honest can feel deeply frustrating and hurtful."
+        },
+        {
+          "role": "client",
+          "text": "It’s like every time I open up, they shut down or change the topic."
+        },
+        {
+          "role": "counselor",
+          "text": "That pattern can make it feel like your feelings don’t matter in the friendship."
+        },
+        {
+          "role": "client",
+          "text": "I don’t want to keep trying if I’m the only one putting effort in."
+        },
+        {
+          "role": "counselor",
+          "text": "Carrying the emotional weight alone can be exhausting."
+        },
+        {
+          "role": "client",
+          "text": "And now I’m starting to think maybe they just don’t care anymore."
+        },
+        {
+          "role": "counselor",
+          "text": "That realization can sting—not because you’re wrong, but because losing someone emotionally hurts even before things officially end."
+        },
+        {
+          "role": "client",
+          "text": "I hate that I still care so much."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q12",
+      "title": "12",
+      "context": [
+        {
+          "role": "client",
+          "text": "Some days we talk like nothing ever went wrong."
+        },
+        {
+          "role": "counselor",
+          "text": "And in those moments, it feels familiar—almost like the friendship you remember."
+        },
+        {
+          "role": "client",
+          "text": "But then suddenly they pull away, and I have no idea why."
+        },
+        {
+          "role": "counselor",
+          "text": "That shift must feel confusing and unsettling."
+        },
+        {
+          "role": "client",
+          "text": "I keep wondering if I did something, but I can’t think of anything specific."
+        },
+        {
+          "role": "counselor",
+          "text": "It makes sense you’d search for a reason when the behavior feels unpredictable."
+        },
+        {
+          "role": "client",
+          "text": "And then when I stop trying, they come back again."
+        },
+        {
+          "role": "counselor",
+          "text": "That cycle can make it hard to know what’s real or stable."
+        },
+        {
+          "role": "client",
+          "text": "It’s not awful. It’s just… inconsistent."
+        },
+        {
+          "role": "counselor",
+          "text": "Not painful enough to walk away, but not steady enough to feel secure."
+        },
+        {
+          "role": "client",
+          "text": "Yeah… and I don’t know what to do with that anymore."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q13",
+      "title": "13",
+      "context": [
+        {
+          "role": "client",
+          "text": "My family keeps reminding me of what they expect from me. It’s nothing new—it’s just always there."
+        },
+        {
+          "role": "counselor",
+          "text": "That kind of constant pressure can become a background weight you carry all the time."
+        },
+        {
+          "role": "client",
+          "text": "I don’t even argue anymore. I just nod."
+        },
+        {
+          "role": "counselor",
+          "text": "Sometimes silence feels easier than repeating a conversation that never changes."
+        },
+        {
+          "role": "client",
+          "text": "I’m not angry. Just tired."
+        },
+        {
+          "role": "counselor",
+          "text": "Being tired doesn’t mean it isn’t heavy."
+        },
+        {
+          "role": "client",
+          "text": "It’s like they don’t really see me—just the version of me they want."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q14",
+      "title": "14",
+      "context": [
+        {
+          "role": "client",
+          "text": "I finally told them how overwhelmed I’ve been. Not everything—but enough."
+        },
+        {
+          "role": "counselor",
+          "text": "Sharing even part of the truth after holding it in for so long can take a lot of courage."
+        },
+        {
+          "role": "client",
+          "text": "They didn’t get everything, but they tried to listen. That surprised me."
+        },
+        {
+          "role": "counselor",
+          "text": "Being met with effort instead of rejection can shift things."
+        },
+        {
+          "role": "client",
+          "text": "I still feel tense, but it’s not as hopeless as before."
+        },
+        {
+          "role": "counselor",
+          "text": "Holding both relief and caution makes sense after years of strain."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know where this leads, but it feels less impossible now."
+        },
+        {
+          "role": "counselor",
+          "text": "Sometimes the first step isn’t clarity—it’s simply being heard differently."
+        },
+        {
+          "role": "client",
+          "text": "I just hope it wasn’t a one-time moment."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q15",
+      "title": "15",
+      "context": [
+        {
+          "role": "client",
+          "text": "I tried talking to them again, and it only made things worse."
+        },
+        {
+          "role": "counselor",
+          "text": "It can feel crushing when reaching out for understanding leads to more pressure instead."
+        },
+        {
+          "role": "client",
+          "text": "They told me I’m ungrateful and wasting opportunities."
+        },
+        {
+          "role": "counselor",
+          "text": "Hearing something like that—especially from family—can cut deeply."
+        },
+        {
+          "role": "client",
+          "text": "I wasn’t trying to argue. I just wanted to explain how overwhelmed I’ve been."
+        },
+        {
+          "role": "counselor",
+          "text": "Wanting to be understood and ending up feeling dismissed can be incredibly painful."
+        },
+        {
+          "role": "client",
+          "text": "Now I regret even trying."
+        },
+        {
+          "role": "counselor",
+          "text": "Protecting yourself after being hurt makes sense."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know why I keep hoping they’ll change."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q16",
+      "title": "16",
+      "context": [
+        {
+          "role": "client",
+          "text": "Sometimes I think they just want what’s best for me, even if it comes out harsh."
+        },
+        {
+          "role": "counselor",
+          "text": "And in those moments, you can see the intention behind their words, even if it’s complicated."
+        },
+        {
+          "role": "client",
+          "text": "But other times I feel like I’m just living their life plan instead of my own."
+        },
+        {
+          "role": "counselor",
+          "text": "That shift—from understanding to feeling controlled—sounds really hard to navigate."
+        },
+        {
+          "role": "client",
+          "text": "I keep telling myself they don’t mean to hurt me, but it still hurts."
+        },
+        {
+          "role": "counselor",
+          "text": "Knowing the intention doesn’t always soften the impact."
+        },
+        {
+          "role": "client",
+          "text": "And then they’ll say something kind or proud, and I start believing everything’s fine again."
+        },
+        {
+          "role": "counselor",
+          "text": "Those warm moments make everything less black-and-white, but also more confusing."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know whether I’m being dramatic or just finally honest with myself."
+        },
+        {
+          "role": "counselor",
+          "text": "It makes sense you’d feel conflicted when the experience isn’t consistently one thing."
+        },
+        {
+          "role": "client",
+          "text": "Yeah… I just don’t know how to feel about any of it anymore."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q17",
+      "title": "17",
+      "context": [
+        {
+          "role": "client",
+          "text": "I don’t feel terrible or broken. I just feel… small."
+        },
+        {
+          "role": "counselor",
+          "text": "Not in crisis—just quietly shrinking in the background."
+        },
+        {
+          "role": "client",
+          "text": "Yeah. Like no one would notice if I stopped trying so hard."
+        },
+        {
+          "role": "counselor",
+          "text": "That kind of invisibility can feel heavy, even without intensity."
+        },
+        {
+          "role": "client",
+          "text": "I’m not upset. Just… tired of feeling like less."
+        },
+        {
+          "role": "counselor",
+          "text": "It sounds like this feeling has been with you for a while."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know if it matters to anyone but me."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q18",
+      "title": "18",
+      "context": [
+        {
+          "role": "client",
+          "text": "Someone told me yesterday that they appreciate how I listen."
+        },
+        {
+          "role": "counselor",
+          "text": "Hearing that must have felt meaningful—like something in you was finally seen."
+        },
+        {
+          "role": "client",
+          "text": "It surprised me more than it should have. I didn’t expect anyone to notice."
+        },
+        {
+          "role": "counselor",
+          "text": "When you’ve spent a long time feeling unnoticed, genuine acknowledgment can catch you off guard."
+        },
+        {
+          "role": "client",
+          "text": "I don’t suddenly feel confident or anything… just a little lighter."
+        },
+        {
+          "role": "counselor",
+          "text": "Even small warmth can make a difference when you’ve been carrying heaviness."
+        },
+        {
+          "role": "client",
+          "text": "Part of me wants to believe it meant something real."
+        },
+        {
+          "role": "counselor",
+          "text": "And another part is careful—not wanting to rely on something uncertain."
+        },
+        {
+          "role": "client",
+          "text": "I just hope it wasn’t pity."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q19",
+      "title": "19",
+      "context": [
+        {
+          "role": "client",
+          "text": "I’ve been thinking, and I’m not sure I bring anything meaningful into anyone’s life."
+        },
+        {
+          "role": "counselor",
+          "text": "That thought sounds painful—like looking at yourself through a harsh, unforgiving lens."
+        },
+        {
+          "role": "client",
+          "text": "People don’t dislike me, they just… forget about me."
+        },
+        {
+          "role": "counselor",
+          "text": "Being overlooked can hurt in a quiet but deep way."
+        },
+        {
+          "role": "client",
+          "text": "I try to be useful, interesting, present—but it never seems enough."
+        },
+        {
+          "role": "counselor",
+          "text": "It sounds exhausting to keep showing up without feeling seen in return."
+        },
+        {
+          "role": "client",
+          "text": "I feel like I’m slowly disappearing."
+        },
+        {
+          "role": "counselor",
+          "text": "Not because you want to—but because you’re tired of trying so hard without being recognized."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know how to stop feeling this way."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q20",
+      "title": "20",
+      "context": [
+        {
+          "role": "client",
+          "text": "Some days I feel like I’m finally becoming someone I can be proud of."
+        },
+        {
+          "role": "counselor",
+          "text": "And on those days, something in you feels steady and possible."
+        },
+        {
+          "role": "client",
+          "text": "But then suddenly I’ll feel like a fraud again."
+        },
+        {
+          "role": "counselor",
+          "text": "That drop—from grounded to doubtful—sounds jarring."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know which version is the real me."
+        },
+        {
+          "role": "counselor",
+          "text": "When the shift feels so big, it’s hard to know what to trust."
+        },
+        {
+          "role": "client",
+          "text": "And I hate that a small setback can undo days of progress."
+        },
+        {
+          "role": "counselor",
+          "text": "The fragility of confidence can be difficult to hold."
+        },
+        {
+          "role": "client",
+          "text": "I wish I could just stay consistent."
+        },
+        {
+          "role": "counselor",
+          "text": "Wanting stability makes sense when you’ve been swinging between extremes."
+        },
+        {
+          "role": "client",
+          "text": "I’m so tired of not knowing who I am."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q21",
+      "title": "21",
+      "context": [
+        {
+          "role": "client",
+          "text": "We’ve been talking more lately—not just updates, but real conversations."
+        },
+        {
+          "role": "counselor",
+          "text": "That shift toward more genuine connection must feel meaningful."
+        },
+        {
+          "role": "client",
+          "text": "He’s been responding faster too, and he actually asked me how I was feeling."
+        },
+        {
+          "role": "counselor",
+          "text": "Those small signs of effort can feel like the distance is finally shrinking."
+        },
+        {
+          "role": "client",
+          "text": "I don’t want to rush it, but I’m starting to feel closer to him again."
+        },
+        {
+          "role": "counselor",
+          "text": "It sounds like you’re letting yourself feel the change without forcing anything."
+        },
+        {
+          "role": "client",
+          "text": "I’m scared to trust it too soon, but part of me really wants to believe this is real progress."
+        },
+        {
+          "role": "counselor",
+          "text": "It’s natural to feel cautious when something tender is starting to heal."
+        },
+        {
+          "role": "client",
+          "text": "I still want us to work. I still want this to mean something."
+        },
+        {
+          "role": "counselor",
+          "text": "And wanting it doesn’t make you naive—it shows how much it mattered to you all along."
+        },
+        {
+          "role": "client",
+          "text": "I still hope this relationship can get better."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q22",
+      "title": "22",
+      "context": [
+        {
+          "role": "client",
+          "text": "We barely talk anymore, and when we do, it feels forced."
+        },
+        {
+          "role": "counselor",
+          "text": "That kind of silence can feel just as painful as arguing—maybe even more."
+        },
+        {
+          "role": "client",
+          "text": "When I try to share how I feel, he just gets defensive or changes the subject."
+        },
+        {
+          "role": "counselor",
+          "text": "That dismissal can make it feel like your emotions don’t have space in the relationship."
+        },
+        {
+          "role": "client",
+          "text": "I feel like I’m holding everything together alone."
+        },
+        {
+          "role": "counselor",
+          "text": "Carrying the effort by yourself can be incredibly draining."
+        },
+        {
+          "role": "client",
+          "text": "And I hate that I keep waiting for him to care."
+        },
+        {
+          "role": "counselor",
+          "text": "That longing—wanting him to show up differently—can hurt in quiet and persistent ways."
+        },
+        {
+          "role": "client",
+          "text": "I don’t want to give up, but I don’t feel chosen either."
+        },
+        {
+          "role": "counselor",
+          "text": "It’s painful to stay when hope feels one-sided."
+        },
+        {
+          "role": "client",
+          "text": "I still hope this relationship can get better."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q23",
+      "title": "23",
+      "context": [
+        {
+          "role": "client",
+          "text": "I’ve been working slowly, but I never feel like I’m catching up."
+        },
+        {
+          "role": "counselor",
+          "text": "Moving forward without feeling progress can be discouraging."
+        },
+        {
+          "role": "client",
+          "text": "Everyone else seems to be improving faster than me."
+        },
+        {
+          "role": "counselor",
+          "text": "Comparisons can make the gap feel even heavier."
+        },
+        {
+          "role": "client",
+          "text": "I’m not failing—I’m just moving at the wrong pace."
+        },
+        {
+          "role": "counselor",
+          "text": "That feeling of “almost enough” can be tiring to carry."
+        },
+        {
+          "role": "client",
+          "text": "I keep wondering if I’m the only one struggling like this."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q24",
+      "title": "24",
+      "context": [
+        {
+          "role": "client",
+          "text": "Some days I finish a whole task and feel proud."
+        },
+        {
+          "role": "counselor",
+          "text": "And in those moments, things feel clear and doable."
+        },
+        {
+          "role": "client",
+          "text": "But the next day I can barely concentrate or do anything."
+        },
+        {
+          "role": "counselor",
+          "text": "That inconsistency can feel confusing and frustrating."
+        },
+        {
+          "role": "client",
+          "text": "I never know which version of me I’ll get."
+        },
+        {
+          "role": "counselor",
+          "text": "The unpredictability itself can become its own kind of stress."
+        },
+        {
+          "role": "client",
+          "text": "And when I can’t work, I feel guilty for wasting time."
+        },
+        {
+          "role": "counselor",
+          "text": "That guilt stacks on top of the struggle, making everything feel heavier."
+        },
+        {
+          "role": "client",
+          "text": "Then when I finally get something done, I doubt whether it even counts."
+        },
+        {
+          "role": "counselor",
+          "text": "Progress doesn’t feel real when it disappears the next day."
+        },
+        {
+          "role": "client",
+          "text": "I keep wondering if I’m the only one struggling like this."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q25",
+      "title": "25",
+      "context": [
+        {
+          "role": "client",
+          "text": "I don’t know if things are weird between us or if I’m just imagining it."
+        },
+        {
+          "role": "counselor",
+          "text": "It sounds like the shift is subtle, but noticeable enough that you feel uneasy."
+        },
+        {
+          "role": "client",
+          "text": "We still talk, just less naturally than before."
+        },
+        {
+          "role": "counselor",
+          "text": "That kind of shift can feel like the closeness is fading without an obvious reason."
+        },
+        {
+          "role": "client",
+          "text": "I don’t feel angry—just unsure."
+        },
+        {
+          "role": "counselor",
+          "text": "Sometimes uncertainty itself can feel heavy, even without conflict."
+        },
+        {
+          "role": "client",
+          "text": "I miss how effortless things used to be."
+        },
+        {
+          "role": "counselor",
+          "text": "Losing ease can feel like losing connection."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know if I should keep trying or just step back."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q26",
+      "title": "26",
+      "context": [
+        {
+          "role": "client",
+          "text": "I finally realized I’ve been the only one making effort in this friendship."
+        },
+        {
+          "role": "counselor",
+          "text": "That recognition can feel painful, especially after investing so much."
+        },
+        {
+          "role": "client",
+          "text": "When I needed support, they were nowhere. But when they need something, they show up like nothing’s wrong."
+        },
+        {
+          "role": "counselor",
+          "text": "That imbalance can feel deeply unfair and disappointing."
+        },
+        {
+          "role": "client",
+          "text": "I shouldn’t have to beg for someone to care."
+        },
+        {
+          "role": "counselor",
+          "text": "Wanting reciprocity doesn’t make you demanding—it makes you human."
+        },
+        {
+          "role": "client",
+          "text": "I’m angry at them, and I’m angry at myself for letting it go on this long."
+        },
+        {
+          "role": "counselor",
+          "text": "That self-directed anger comes from carrying the weight alone."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know if I should keep trying or just step back."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q27",
+      "title": "27",
+      "context": [
+        {
+          "role": "client",
+          "text": "My family keeps telling me what path I should take. It’s always been like that."
+        },
+        {
+          "role": "counselor",
+          "text": "That kind of ongoing expectation can feel like something you carry, not something you choose."
+        },
+        {
+          "role": "client",
+          "text": "I don’t argue anymore—there’s no point."
+        },
+        {
+          "role": "counselor",
+          "text": "When conversations never change, silence can become the easier option."
+        },
+        {
+          "role": "client",
+          "text": "I just follow along because it’s simpler."
+        },
+        {
+          "role": "counselor",
+          "text": "Simpler doesn’t always mean lighter."
+        },
+        {
+          "role": "client",
+          "text": "I just don’t know how to tell them what I really want."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q28",
+      "title": "28",
+      "context": [
+        {
+          "role": "client",
+          "text": "I finally told them a little bit of how I’ve been feeling."
+        },
+        {
+          "role": "counselor",
+          "text": "Sharing that after holding it in must have taken courage."
+        },
+        {
+          "role": "client",
+          "text": "They didn’t completely get it, but they didn’t shut me down either."
+        },
+        {
+          "role": "counselor",
+          "text": "Sometimes even a small shift in response can feel huge."
+        },
+        {
+          "role": "client",
+          "text": "I’m still nervous about where this goes."
+        },
+        {
+          "role": "counselor",
+          "text": "Hope can feel fragile when the history is heavy."
+        },
+        {
+          "role": "client",
+          "text": "But part of me felt seen for the first time."
+        },
+        {
+          "role": "counselor",
+          "text": "Being seen—even briefly—can change how close or distant everything feels."
+        },
+        {
+          "role": "client",
+          "text": "I just don’t know how to tell them what I really want."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q29",
+      "title": "29",
+      "context": [
+        {
+          "role": "client",
+          "text": "Some days I think I’m finally growing into the person I want to be."
+        },
+        {
+          "role": "counselor",
+          "text": "And those days feel steady—like something inside is aligning."
+        },
+        {
+          "role": "client",
+          "text": "But then suddenly I feel small again, like none of it matters."
+        },
+        {
+          "role": "counselor",
+          "text": "That sudden drop can be disorienting and discouraging."
+        },
+        {
+          "role": "client",
+          "text": "I keep trying to hold onto confidence, but it slips."
+        },
+        {
+          "role": "counselor",
+          "text": "Confidence can feel temporary when the foundation still feels shaky."
+        },
+        {
+          "role": "client",
+          "text": "And when I’m doing well, I keep waiting for something to go wrong."
+        },
+        {
+          "role": "counselor",
+          "text": "Hope mixed with fear can feel complicated to sit with."
+        },
+        {
+          "role": "client",
+          "text": "I don’t know which part of me is real."
+        },
+        {
+          "role": "counselor",
+          "text": "When you fluctuate like this, it’s hard to trust either extreme."
+        },
+        {
+          "role": "client",
+          "text": "Maybe I’m just tired."
+        }
+      ]
+    }
+    ,
+    {
+      "id": "Q30",
+      "title": "30",
+      "context": [
+        {
+          "role": "client",
+          "text": "I don’t think I’m becoming better—I think I’m just pretending."
+        },
+        {
+          "role": "counselor",
+          "text": "That feels heavy—like you’re carrying doubt on top of effort."
+        },
+        {
+          "role": "client",
+          "text": "When people compliment me, it doesn’t feel real."
+        },
+        {
+          "role": "counselor",
+          "text": "It’s hard to let words in when they don’t match how you see yourself."
+        },
+        {
+          "role": "client",
+          "text": "I feel like everyone else is moving forward and I’m just stuck."
+        },
+        {
+          "role": "counselor",
+          "text": "Feeling left behind can make everything feel slower and heavier."
+        },
+        {
+          "role": "client",
+          "text": "I’ve been trying so hard, but nothing feels different."
+        },
+        {
+          "role": "counselor",
+          "text": "Trying without feeling change can wear down hope."
+        },
+        {
+          "role": "client",
+          "text": "I don’t feel angry—I just feel empty."
+        },
+        {
+          "role": "counselor",
+          "text": "Emptiness can be its own kind of pain."
+        },
+        {
+          "role": "client",
+          "text": "Maybe I’m just tired."
+        }
+      ]
+    }    
+  ]
+}
