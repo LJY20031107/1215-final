@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import  { useEffect, useMemo, useRef, useState } from "react";
 
 type QAContextTurn = { role: string; text: string };
 
@@ -416,11 +416,6 @@ export default function App() {
     }
     return missing;
   }
-
-  const totalRatings = useMemo(() => {
-    // 20 questions * 5 counselors * 5 criteria = 500 (but we won't show 500 to evaluator)
-    return assignedQuestions.length * COUNSELOR_LETTERS.length * CRITERIA.length;
-  }, [assignedQuestions.length]);
 
   const missingRatings = useMemo(() => {
     return countMissingRatings();
